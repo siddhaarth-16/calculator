@@ -20,8 +20,4 @@ jobs:
           username: ${{ vars.DOCKER_USER_NAME }}
           password: ${{ secrets.DOCKER_TOKEN }}
 
-      - name: Build Docker Image
-        run: docker build -t siddhukaviya/calculator:gitaction -f backend/Dockerfile backend/
-
-      - name: Push Docker Image
-        run: docker push siddhukaviya/calculator:gitaction
+      
