@@ -28,6 +28,10 @@ jobs:
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
+        - name: Check dockerignore
+  run: |
+    ls -la
+    cat .dockerignore || echo "No .dockerignore"
 
       - name: Build and Push Docker Image
         uses: docker/build-push-action@v6
