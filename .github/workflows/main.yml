@@ -21,7 +21,7 @@ jobs:
           password: ${{ secrets.DOCKER_TOKEN }}
 
       - name: Build Docker Image
-        run: docker build -t siddhukaviya/github-backend:gta -f backend/Dockerfile backend/
+        run: docker build -t siddhukaviya/github-backend:gta .
 
       - name: Push Docker Image
         run: docker push siddhukaviya/github-backend:gta
