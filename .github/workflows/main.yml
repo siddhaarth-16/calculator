@@ -15,8 +15,8 @@ jobs:
         uses: actions/checkout@v4
 
       # Step 2: Build Docker Image
-      - name: Build Docker Image
-        run: docker build -t siddhukaviya/ramaya:gitaction .
+      - name : Build Docker Image
+        run: docker build -t siddhukaviya/ramaya:gitaction ./backend
 
       # Step 3: Login to Docker Hub
       - name: Login to Docker Hub
